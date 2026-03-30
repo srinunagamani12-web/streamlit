@@ -1,0 +1,60 @@
+import streamlit as st
+
+# Bootstrap HTML
+
+bootstrap_code = """
+
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+</head>
+<body>
+
+<div class="container mt-5">
+  <h2 class="text-center mb-4">User Table</h2>
+
+  <table class="table table-striped table-bordered table-hover text-center">
+    <thead class="table-dark">
+      <tr>
+        <th>ID</th>
+        <th>Name</th>
+        <th>Email</th>
+        <th>Status</th>
+      </tr>
+    </thead>
+
+```
+<tbody>
+  <tr>
+    <td>1</td>
+    <td>Alice</td>
+    <td>alice@example.com</td>
+    <td><span class="badge bg-success">Active</span></td>
+  </tr>
+
+  <tr>
+    <td>2</td>
+    <td>Bob</td>
+    <td>bob@example.com</td>
+    <td><span class="badge bg-warning text-dark">Pending</span></td>
+  </tr>
+</tbody>
+```
+
+  </table>
+
+</div>
+
+</body>
+</html>
+"""
+
+# Render HTML inside Streamlit
+
+st.components.v1.html(bootstrap_code, height=500, scrolling=True)
